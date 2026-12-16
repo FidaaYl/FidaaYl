@@ -1,0 +1,118 @@
+{
+  "username": "FidaaYl",
+  "displayName": "FIDAA",
+  "role": "Full-stack developer crafting web, mobile & AI products",
+  "location": "Remote · Always building",
+  "avatar": "profile/avatar.jpg",
+  "avatarCircularMask": true,
+  "about": [
+    {
+      "message": "feat: building Basa'ir Quranic active recall & AI studio",
+      "date": "today"
+    },
+    {
+      "message": "chore: exploring RAG agents, TypeScript & motion systems",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched DocuBot Discord agent & Aether Studio",
+      "date": "last month"
+    },
+    {
+      "message": "init: started shipping full-stack web & mobile apps",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Motion", "icon": "framer" },
+    { "name": "React Native", "icon": "react" },
+    { "name": "Expo", "icon": "expo" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "Python", "icon": "python" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Supabase", "icon": "supabase" },
+    { "name": "Firebase", "icon": "firebase" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    {
+      "name": "basair-quran",
+      "url": "https://github.com/FidaaYl/basair-quran",
+      "description": "Intelligent Quranic active recall, Mutashabihat explorer & thematic studio.",
+      "language": "JavaScript",
+      "tags": ["React", "Active Recall", "Quranic Tech"]
+    },
+    {
+      "name": "docubot",
+      "url": "https://github.com/FidaaYl/docubot",
+      "description": "Self-serve AI docs & community support RAG agent built for Discord.",
+      "language": "TypeScript",
+      "tags": ["RAG", "AI Agent", "Discord"]
+    },
+    {
+      "name": "aether-studio",
+      "url": "https://github.com/FidaaYl/aether-studio",
+      "description": "Cinematic digital design & creative engineering studio portfolio.",
+      "language": "TypeScript",
+      "tags": ["React", "Framer Motion", "UI/UX"]
+    },
+    {
+      "name": "obsidian-restaurant",
+      "url": "https://github.com/FidaaYl/obsidian-restaurant",
+      "description": "Editorial fine-dining restaurant experience built with Next.js 16.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Tailwind", "Motion"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@FidaaYl",
+      "url": "https://github.com/FidaaYl",
+      "icon": "github"
+    },
+    {
+      "label": "Email",
+      "handle": "fidaayalaoui@gmail.com",
+      "url": "mailto:fidaayalaoui@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Repositories",
+      "handle": "Explore all repos",
+      "url": "https://github.com/FidaaYl?tab=repositories",
+      "icon": "git"
+    },
+    {
+      "label": "Basa'ir",
+      "handle": "Featured project",
+      "url": "https://github.com/FidaaYl/basair-quran",
+      "icon": "sparkles"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F8F5FC",
+      "border": "#E2D6F3",
+      "text": "#170E24",
+      "muted": "#6C5B82",
+      "squares": ["#EDE6F7", "#D6C2FA", "#AE82F5", "#7C3AED", "#4C1D95"],
+      "portrait": ["#EDE6F7", "#DFD0F9", "#C5A3F7", "#A46CF0", "#823EE6", "#5D21B6", "#35116E"]
+    },
+    "dark": {
+      "card": "#0F0A17",
+      "border": "#281D3D",
+      "text": "#F5F0FF",
+      "muted": "#9E8EB8",
+      "squares": ["#1C132B", "#3B1E6D", "#6D28D9", "#9333EA", "#C084FC"],
+      "portrait": ["#1C132B", "#2D1852", "#4B1E8C", "#6E2CD6", "#964CF2", "#BC85FB", "#E4CCFF"]
+    }
+  }
+}
